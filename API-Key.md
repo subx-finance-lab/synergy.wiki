@@ -1,0 +1,1 @@
+[Please follow the instructions here for access to the Synergy API Key](https://subxfinance.tawk.help/article/enterprise-partnerships)
