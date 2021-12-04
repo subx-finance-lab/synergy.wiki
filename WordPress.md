@@ -21,6 +21,14 @@ The token extension enables website owners to verify a token is owned by a walle
 ### Plugin Installation
 Repeat the following steps for each plugin you are installing. Please install Synergy Core before installing any other extensions.
 
+**1. Install Synergy plugin**
+
+![](https://github.com/subx-finance-lab/synergy/blob/main/assets/wordpress/installation/installation-1.png)
+
+**2. Activate Synergy plugin when prompted**
+
+![](https://github.com/subx-finance-lab/synergy/blob/main/assets/wordpress/installation/installation-2.png)
+
 # Usage
 ### Core
 No configuration is required.
