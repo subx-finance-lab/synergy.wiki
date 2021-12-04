@@ -31,12 +31,26 @@ Repeat the following steps for each plugin you are installing. Please install Sy
 
 # Usage
 ### Core
-No configuration is required.
+No configuration is required. A 'Log In With a Crypto Wallet' button will automatically appear.
+
+![](https://github.com/subx-finance-lab/synergy/blob/main/assets/wordpress/usage/usage-1.png)
+![](https://github.com/subx-finance-lab/synergy/blob/main/assets/wordpress/usage/usage-2.png)
 
 ### Token Extension Configuration
+Please visit the Synergy Token Extension administrative panel as shown below. The following fields needs to be filled up:
+* SUBX Synergy API Key - [Register for your API Key](https://github.com/subx-finance-lab/synergy/wiki/API-Key)
+* Token's Contract Address
+* Name of Token
+
+![](https://github.com/subx-finance-lab/synergy/blob/main/assets/wordpress/usage/usage-3.png)
 
 # Advanced
 ### WordPress Shortcode
 `[synergy_login_button]`
 
-The shortcode above is available for all users that installed Synergy Core.
+The shortcode above is available for all users that installed Synergy Core. The shortcode's button is designed to adapt to your current WordPress theme for a fluid user experience.
+
+**Sample Usage**
+
+![](https://github.com/subx-finance-lab/synergy/blob/main/assets/wordpress/advanced/shortcode-1.png)
+![](https://github.com/subx-finance-lab/synergy/blob/main/assets/wordpress/advanced/shortcode-2.png)
