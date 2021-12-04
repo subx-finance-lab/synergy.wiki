@@ -15,8 +15,8 @@ The token extension enables website owners to verify a token is owned by a walle
 * `php-gmp` or `php-bcmath` PHP Extension Installed
 
 ### Download Plugins
-* [Synergy Core v1.0.0](https://subx.finance)
-* [Synergy Token Extension v1.0.0](https://subx.finance)
+* [Synergy Core v1.0.0](https://github.com/subx-finance-lab/synergy/releases/download/v1.0.0/synergy-core-1.0.0.zip)
+* [Synergy Token Extension v1.0.0](https://github.com/subx-finance-lab/synergy/releases/download/v1.0.0/synergy-token-1.0.0.zip)
 
 ### Plugin Installation
 Repeat the following steps for each plugin you are installing. Please install Synergy Core before installing any other extensions.
