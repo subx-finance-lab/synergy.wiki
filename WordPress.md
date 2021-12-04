@@ -9,16 +9,26 @@ The token extension enables website owners to verify a token is owned by a walle
 **Additional extension plugins are currently in the works.**
 
 # Installation
+### System Requirements
+* WordPress 4.6 or Higher
+* PHP 5.6 or Higher
+* `php-gmp` or `php-bcmath` PHP Extension Installed
 
 ### Download Plugins
 * [Synergy Core v1.0.0](https://subx.finance)
 * [Synergy Token Extension v1.0.0](https://subx.finance)
 
 ### Plugin Installation
-
-### Token Configuration
+Repeat the following steps for each plugin you are installing. Please install Synergy Core before installing any other extensions.
 
 # Usage
+### Core
+No configuration is required.
+
+### Token Extension Configuration
 
 # Advanced
 ### WordPress Shortcode
+`[synergy_login_button]`
+
+The shortcode above is available for all users that installed Synergy Core.
