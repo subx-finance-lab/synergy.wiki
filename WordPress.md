@@ -14,6 +14,10 @@ The token extension enables website owners to verify a token is owned by a walle
 * [Synergy Core v1.0.0](https://subx.finance)
 * [Synergy Token Extension v1.0.0](https://subx.finance)
 
+### Plugin Installation
+
+### Token Configuration
+
 # Usage
 
 # Advanced
