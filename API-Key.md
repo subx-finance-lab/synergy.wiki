@@ -1,1 +1,3 @@
-[Please follow the instructions here for access to the Synergy API Key](https://subxfinance.tawk.help/article/enterprise-partnerships)
+**Introductory Yearly Pricing:** $1000 USD of SFX
+
+[Please contact us for a Synergy API Key](https://subxfinance.tawk.help/article/enterprise-partnerships)
